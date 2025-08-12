@@ -3,11 +3,10 @@
 ## 개요
 - **목표:** Ames, Iowa의 주택 특성 데이터를 기반으로 주택의 최종 판매가격(**SalePrice**)을 예측하는 회귀 모델 구현
 - **대회 링크:** [Kaggle Competition](https://www.kaggle.com/c/house-prices-advanced-regression-techniques)
-- **알고리즘 예시:** Ridge, XGBoost, LightGBM 등
+- **알고리즘 예시:** Ridge, Lasso, RF 등
 - **핵심 포인트:**
   - 결측치 처리
   - 범주형/수치형 변수 전처리(one-hot-incoding, Scaling)
-  - 피처 엔지니어링 및 스케일링
   - 회귀 모델 학습 및 성능 비교
 
 ## 데이터 구성
